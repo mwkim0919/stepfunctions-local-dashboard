@@ -2,17 +2,21 @@
   "name": "stepfunctions-cli-dashboard",
   "version": "0.1.0",
   "private": true,
+  "proxy": "http://localhost:3001",
   "dependencies": {
     "aws-sdk": "latest",
     "express": "^4.16.4",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
     "react-router-dom": "^5.0.0",
-    "react-scripts": "3.0.0",
+    "react-scripts": "5.0.1",
+    "reactflow": "^11.11.4",
     "uuid": "^3.3.2"
   },
   "scripts": {
     "start": "react-scripts start",
+    "start:backend": "node server.js",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start\"",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
